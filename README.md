@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="docs/img/financiacion.jpg"
+       alt="Logotipos del Gobierno de España, del Ministerio de Derechos Sociales, Consumo y Agenda 2030, de la Dirección General de Agenda 2030 y de la Agenda 2030"
+       width="760">
+</p>
+
+Esta publicación ha sido realizada con el apoyo financiero del Ministerio de Derechos Sociales, Consumo y Agenda 2030. El contenido de dicha publicación es responsabilidad exclusiva de la entidad subvencionada y no refleja necesariamente la opinión del Ministerio de Derechos Sociales, Consumo y Agenda 2030.
+
+Proyecto «Agentes cognitivos para una educación accesible e inclusiva en el aula universitaria» (Universidad Carlos III de Madrid, expediente 2025D373).
+
 # slide_detection — detección de elementos en diapositivas con Gemini
 
 Analiza las diapositivas de una presentación con Gemini (Vertex AI) y devuelve, para cada
@@ -120,3 +130,9 @@ Ninguna de estas llamadas toca Gemini — todo el coste de red ya se pagó antes
 - Las cajas de Gemini pueden ser imprecisas (demasiado grandes, mal ajustadas al contenido
   real) de forma no determinista; cambiar de modelo no lo soluciona de forma fiable — cada uno
   falla de una manera distinta en los mismos casos difíciles.
+
+## Licencia
+
+Copyright 2026 Universidad Carlos III de Madrid.
+
+Este software se distribuye bajo la [Licencia Pública de la Unión Europea, versión 1.2 (EUPL-1.2)](LICENSE). Consulta también el fichero [NOTICE](NOTICE).

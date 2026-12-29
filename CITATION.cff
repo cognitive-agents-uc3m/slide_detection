@@ -1,0 +1,11 @@
+# Añadir como autores a las personas que desarrollaron el código, con "family-names" y "given-names".
+cff-version: 1.2.0
+message: "Si utilizas este software, cítalo con estos datos."
+type: software
+title: "slide_detection: detección de elementos en diapositivas"
+authors:
+  - name: "Proyecto Agentes cognitivos, Universidad Carlos III de Madrid"
+    website: "https://cognitiveagent.uc3m.es/"
+repository-code: "https://github.com/cognitive-agents-uc3m/slide_detection"
+url: "https://cognitiveagent.uc3m.es/"
+license: EUPL-1.2
